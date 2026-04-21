@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="user" placeholder="Username">
+<input id="pass" placeholder="Password">
+<button onclick="login()">login</button>
+<script>
+function login(){
+    let u = document.getElementById("user").value;
+    let p = document.getElementById("pass").value;
+    localStorage.setItem("user",u);
+    localStorage.setItem("pass",p);
+    alert("Saved");
+}
+</script>
+</body>
+</html>

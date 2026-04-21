@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>The Window Object</h1>
+<h2>The localStorage Property</h2>
+
+<p>Saved name is:</p>
+<p id="demo"></p>
+
+
+<input type="text" name="" id="data" oninput="adddata()">
+<input type="text" name="" id="data1" >
+<button onclick="add_data()">click</button>
+<script>
+// Set Item
+function add_data(){
+        let value=document.getElementById("data1").value
+        localStorage.setItem("new_data",value)
+    
+}
+function adddata(){
+        let value=document.getElementById("data").value
+        localStorage.setItem("name",value)
+    }
+localStorage.setItem("lastname", "meet");
+localStorage.setItem("age", "18");
+// Retrieve
+document.getElementById("demo").innerHTML = localStorage.getItem("lastname");
+
+localStorage.removeItem("age")
+localStorage.clear()
+</script>
+
+</body>
+</html>

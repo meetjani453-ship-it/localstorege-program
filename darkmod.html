@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="dark()">dark mode</button>
+<script>
+function dark(){
+    document.body.style.background="black";
+    localStorage.setItem("theme", "dark");
+}
+if(localStorage.getItem("theme")==="dark"){
+    document.body.style.background ="black";
+}
+</script>
+</body>
+</html>
